@@ -28,14 +28,35 @@ body { background: var(--ds-page); }
 @media (min-width: 600px) {
     .file-card .file-header .file-title { font-size: 58px; }
 }
-/* Heading glow for "من شغلنا": bold antique gold with a soft shine. */
+/* Gallery heading: bold antique gold that slowly glows on and fades off. */
+@keyframes mj-heading-glow {
+    0%, 100% {
+        opacity: 0.74;
+        text-shadow:
+            0 0 5px rgba(154, 116, 52, 0.14),
+            0 0 12px rgba(198, 160, 88, 0.10);
+    }
+    50% {
+        opacity: 1;
+        text-shadow:
+            0 0 8px rgba(154, 116, 52, 0.30),
+            0 0 20px rgba(198, 160, 88, 0.26),
+            0 0 36px rgba(198, 160, 88, 0.16);
+    }
+}
 .file-card .file-group-heading.is-glow {
     font-weight: 800;
     color: #9a7434;
-    text-shadow:
-        0 0 6px rgba(154, 116, 52, 0.18),
-        0 0 14px rgba(198, 160, 88, 0.16),
-        0 0 26px rgba(198, 160, 88, 0.10);
+    animation: mj-heading-glow 2.8s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+    .file-card .file-group-heading.is-glow {
+        animation: none;
+        text-shadow:
+            0 0 6px rgba(154, 116, 52, 0.20),
+            0 0 14px rgba(198, 160, 88, 0.18),
+            0 0 26px rgba(198, 160, 88, 0.10);
+    }
 }
 </style>
 </head>
