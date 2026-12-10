@@ -31,17 +31,19 @@ body { background: var(--ds-page); }
 /* Gallery heading: bold antique gold that slowly glows on and fades off. */
 @keyframes mj-heading-glow {
     0%, 100% {
-        opacity: 0.74;
+        opacity: 0.9;
         text-shadow:
-            0 0 5px rgba(154, 116, 52, 0.14),
-            0 0 12px rgba(198, 160, 88, 0.10);
+            0 1px 2px rgba(84, 60, 20, 0.34),
+            0 0 6px rgba(154, 116, 52, 0.28),
+            0 0 14px rgba(198, 160, 88, 0.20);
     }
     50% {
         opacity: 1;
         text-shadow:
-            0 0 8px rgba(154, 116, 52, 0.30),
-            0 0 20px rgba(198, 160, 88, 0.26),
-            0 0 36px rgba(198, 160, 88, 0.16);
+            0 1px 2px rgba(84, 60, 20, 0.30),
+            0 0 10px rgba(154, 116, 52, 0.45),
+            0 0 22px rgba(198, 160, 88, 0.40),
+            0 0 40px rgba(198, 160, 88, 0.24);
     }
 }
 .file-card .file-group-heading.is-glow {
@@ -49,12 +51,16 @@ body { background: var(--ds-page); }
     align-items: center;
     gap: 10px;
     font-weight: 800;
-    color: #9a7434;
+    color: #8f6a2e;
     animation: mj-heading-glow 2.8s ease-in-out infinite;
 }
 @keyframes mj-arrow-glow {
-    0%, 100% { filter: drop-shadow(0 0 2px rgba(154, 116, 52, 0.18)); }
-    50% { filter: drop-shadow(0 0 6px rgba(198, 160, 88, 0.50)); }
+    0%, 100% {
+        filter: drop-shadow(0 1px 2px rgba(84, 60, 20, 0.32)) drop-shadow(0 0 4px rgba(154, 116, 52, 0.32));
+    }
+    50% {
+        filter: drop-shadow(0 1px 2px rgba(84, 60, 20, 0.28)) drop-shadow(0 0 9px rgba(198, 160, 88, 0.62));
+    }
 }
 .file-card .mj-arrow {
     flex: none;
@@ -64,13 +70,16 @@ body { background: var(--ds-page); }
     animation: mj-arrow-glow 2.8s ease-in-out infinite;
 }
 @media (prefers-reduced-motion: reduce) {
-    .file-card .mj-arrow { animation: none; filter: drop-shadow(0 0 3px rgba(154, 116, 52, 0.24)); }
+    .file-card .mj-arrow {
+        animation: none;
+        filter: drop-shadow(0 1px 2px rgba(84, 60, 20, 0.30)) drop-shadow(0 0 5px rgba(198, 160, 88, 0.35));
+    }
     .file-card .file-group-heading.is-glow {
         animation: none;
         text-shadow:
-            0 0 6px rgba(154, 116, 52, 0.20),
-            0 0 14px rgba(198, 160, 88, 0.18),
-            0 0 26px rgba(198, 160, 88, 0.10);
+            0 1px 2px rgba(84, 60, 20, 0.32),
+            0 0 8px rgba(154, 116, 52, 0.32),
+            0 0 18px rgba(198, 160, 88, 0.24);
     }
 }
 </style>
