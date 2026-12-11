@@ -35,6 +35,26 @@ body { background: var(--ds-page); }
     .file-card .file-header .mj-logo { width: 132px; }
     .file-card .file-header .file-title { font-size: 58px; }
 }
+
+/* Hero line under the name: bold, held inside a full-width gold ring. Decorative only: thin outline, no shadow, not a control. */
+.file-card .file-header .file-intro {
+    display: block;
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 12px 18px;
+    font-weight: 700;
+    line-height: 1.45;
+    text-align: center;
+    text-wrap: balance;
+    border: 1px solid #C0A24E;
+    border-radius: 999px;
+    background: rgba(180, 155, 58, 0.045);
+}
+@media (max-width: 430px) {
+    .file-card .file-header .file-intro { font-size: 13px; padding: 11px 14px; }
+}
 /* Gallery heading: bold antique gold that slowly glows on and fades off. */
 @keyframes mj-heading-glow {
     0%, 100% {
