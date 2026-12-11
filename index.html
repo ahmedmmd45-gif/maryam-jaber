@@ -78,6 +78,19 @@ body { background: var(--ds-page); }
     margin-bottom: -34px;
     animation: mj-arrow-glow 2.8s ease-in-out infinite;
 }
+
+/* The three service buttons under the inquiry button: warm gold wash, clear gold edge, deeper gold label. They read as buttons at a glance and still sit below the dark inquiry button. */
+.file-card .file-button[data-variant="secondary"] {
+    background: #F8EED2;
+    border-color: #A5852F;
+    color: #6B5114;
+    font-weight: 500;
+    box-shadow: 0 1px 2px rgba(84, 60, 20, 0.10);
+}
+.file-card .file-button[data-variant="secondary"] svg { color: #8A6A22; }
+@media (hover: hover) {
+    .file-card .file-button[data-variant="secondary"]:hover { background: #F3E4BE; border-color: #8F7024; }
+}
 @media (prefers-reduced-motion: reduce) {
     .file-card .mj-arrow {
         animation: none;
