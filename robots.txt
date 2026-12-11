@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmedmmd45-gif.github.io/maryam-jaber/sitemap.xml
